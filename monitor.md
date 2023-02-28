@@ -25,7 +25,7 @@
   "editable": true,
   "fiscalYearStartMonth": 0,
   "graphTooltip": 0,
-  "id": 1,
+  "id": 2,
   "links": [
     {
       "asDropdown": false,
@@ -328,7 +328,7 @@
   },
   "timepicker": {},
   "timezone": "",
-  "title": "tutorial_mysql",
+  "title": "monitor",
   "uid": "HOBcPcbVk",
   "version": 1,
   "weekStart": ""
